@@ -1,0 +1,17 @@
+name: os-test
+
+on:
+ push:
+  branches:
+    - main
+jobs:
+ linux-test:
+  runs-on: ubuntu-latest
+  steps:
+   - name: linux-machine
+     run: echo "Running tests on Linux"
+ windows-test:
+  runs-on: windows-latest
+  steps:
+   - name: windows-machine
+     run: echo "Runing tests on Windows"
